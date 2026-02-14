@@ -1,0 +1,9 @@
+{
+  "name": "LOLVERSE",
+  "description": "The social universe for jokes, chaos, and pure fun. Compete in hilarious game modes, earn 'Laughs', and become a Caption King.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
